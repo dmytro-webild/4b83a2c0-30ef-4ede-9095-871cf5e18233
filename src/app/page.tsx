@@ -46,7 +46,7 @@ export default function LandingPage() {
         <HeroBillboardScroll
           title="Experience Culinary Excellence"
           description="Discover an unforgettable dining journey where tradition meets innovation. Savor handcrafted dishes prepared with the finest ingredients in an elegant atmosphere."
-          background="radial-gradient"
+          background={{ variant: "radial-gradient" }}
           tag="Fine Dining"
           tagIcon={Utensils}
           tagAnimation="slide-up"
